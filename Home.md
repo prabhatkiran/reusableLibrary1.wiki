@@ -76,7 +76,6 @@ Define a component container in your view (link to example). The id is needed to
 
    
 ## 3. Edit the _Controller_
-3. Edit controller
 The re-use component is initialized in the respective controller for the view we have defined in step 2. The component expects the model paths that shall be bound to the respective ui elements in the parameter componentData. As this parameter cannot be defined in a declarative XML view, the parameter must be filled in the controller. Thus, we initialize the re-use component of the first tab in the onInit() and of the other tabs in the onNavigate() function of the respective controller.
 
 The _initObjectReusableTable() function
