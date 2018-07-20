@@ -13,7 +13,7 @@ This blog describes the steps on how to integrate SAP UI5 application with a Fio
 	       }
            },
 	   "resourceRoots": {
-	       "sap.lbn.uilib": "resources/sap/lbn/uilib"
+	       "sap.ui5con.lib.reusablelibrary1": "resources/sap/ui5con/lib/reusablelibrary1"
 	   }
        }
     }
@@ -24,20 +24,20 @@ This blog describes the steps on how to integrate SAP UI5 application with a Fio
      {
           "routes": [
                 {
-                  "path": "/webapp/resources/sap/lbn/uilib",
+                  "path": "/webapp/resources/sap/ui5con/lib/reusablelibrary",
                   "target":
                      {
                         "type": "application",
-                        "name": "saplbnuilib"
+                        "name": "sapui5conlibreusablelibrary1"
                       },
                    "description": "Fiori Reuse Library for LBN"
                 },
                 {
-                   "path": "/resources/sap/lbn/uilib",
+                   "path": "/resources/sap/ui5con/lib/reusablelibrary",
                    "target": 
                       {
                         "type": "application",
-                        "name": "saplbnuilib"
+                        "name": "sapui5conlibreusablelibrary1"
                       },
                    "description": "Fiori Reuse Library for LBN"
                 }
