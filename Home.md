@@ -14,7 +14,7 @@ The whole process can be broken down into two steps:
 click "Finish"
 ### 3. Create a new folders 'components' and 'util'  at the path src> sap>ui5con>lib>reusablelibrary1>.
    The components folder will be used to add new reusable components.
-   The utils folder will be used to add https://github.com/prabhatkiran/reusableLibrary1/blob/master/src/sap/ui5con/lib/reusablelibrary1/util/ComponentHelper.js[componentHelper.js] and https://github.com/prabhatkiran/reusableLibrary1/blob/master/src/sap/ui5con/lib/reusablelibrary1/util/StringUtil.js[stringUtil.js] files
+   The utils folder will be used to add https://github.com/prabhatkiran/reusableLibrary1/blob/master/src/sap/ui5con/lib/reusablelibrary1/util/ComponentHelper.js and https://github.com/prabhatkiran/reusableLibrary1/blob/master/src/sap/ui5con/lib/reusablelibrary1/util/StringUtil.js files
 
 ### 4. Now, create a reusable component name 'reusableTable'.
    The component should follow the normal project structure like a standalone application (having a 
